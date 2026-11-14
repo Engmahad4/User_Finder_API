@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Directory Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>User Directory</h1>
+                <p>Manage and explore your users</p>
+            </div>
+            <div class="header-icon">UD</div>
+        </header>
+
+        <!-- Statistics -->
+        <section class="stats">
+            <div class="stat-card">
+                <span>Total Users</span>
+                <h2 id="totalUsers">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Companies</span>
+                <h2 id="totalCompanies">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <span>Locations</span>
+                <h2 id="totalLocations">0</h2>
+            </div>
+        </section>
+
+        <!-- Search -->
+        <section class="toolbar">
+            <div>
+                <h2>All Users</h2>
+                <p>Browse all registered users</p>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search users..."
+            >
+        </section>
+
+        <!-- Loading -->
+        <p id="loading">Loading users...</p>
+
+        <!-- Error -->
+        <p id="error"></p>
+
+        <!-- Users -->
+        <section class="users-grid" id="usersContainer">
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>© 2026 User Directory. All rights reserved.</p>
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
